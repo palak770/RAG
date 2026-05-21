@@ -1,0 +1,30 @@
+Python programming Introduction
+
+    Python is one of the most popular programming languages. It’s simple to use, packed with features and supported by a wide range of libraries and frameworks. Its clean syntax makes it beginner-friendly.
+
+A high-level language, used in data science, automation, AI, web development and more.
+Known for its readability, which means code is easier to write, understand and maintain.
+Backed by strong library support, we don’t have to build everything from scratch.
+Applications-of-Python.webp
+
+Why Learn Python?
+Requires fewer lines of code compared to other programming languages like Java.
+Provides libraries and frameworks such as Django and Flask for web development and tools like Pandas, TensorFlow and Scikit-learn for artificial intelligence, machine learning and data analysis.
+Cross-platform, works on Windows, Mac and Linux without major changes.
+Used by top tech companies like Google, Netflix and NASA.
+Many Python coding job opportunities in Software Development, Data Science and AI/ML.
+
+Python is a high-level, interpreted, and general-purpose dynamic programming language that focuses on code readability. It generally has small programs when compared to Java and C.
+
+Famous Application Built using Python
+YouTube: World’s largest video-sharing platform uses Python for features like video streaming and backend services.
+Instagram: This popular social media app relies on Python’s simplicity for scaling and handling millions of users.
+Spotify: Python is used for backend services and machine learning to personalize music recommendations.
+Dropbox: The file hosting service uses Python for both its desktop client and server-side operations.
+Netflix: Python powers key components of Netflix’s recommendation engine and content delivery systems (CDN).
+Google: Python is one of the key languages used in Google for web crawling, testing and data analysis.
+Uber: Python helps Uber handle dynamic pricing and route optimization using machine learning.
+Pinterest: Python is used to process and store huge amounts of image data efficiently.
+The above is a small list, these days almost all large tech companies use Python for one or the other things.
+
+
